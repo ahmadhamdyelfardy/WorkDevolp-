@@ -1,0 +1,256 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WorkDevolp | الصفحة الرسمية</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #080d18;
+    color: white;
+}
+
+header {
+    padding: 22px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    background: #101a2c;
+}
+
+.logo {
+    color: #00aaff;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00aaff;
+}
+
+.hero {
+    min-height: 75vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    background: radial-gradient(circle, #132b4a, #080d18 70%);
+}
+
+.hero h1 {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #00aaff;
+}
+
+.hero p {
+    color: #b8c5d8;
+    font-size: 18px;
+    line-height: 1.9;
+    max-width: 600px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 30px;
+    background: #008cff;
+    color: white;
+    padding: 14px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0066cc;
+    transform: translateY(-3px);
+}
+
+section {
+    padding: 65px 10%;
+    text-align: center;
+}
+
+section h2 {
+    color: #00aaff;
+    margin-bottom: 25px;
+    font-size: 30px;
+}
+
+section p {
+    color: #c3ccda;
+    line-height: 1.9;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.card {
+    background: #121f34;
+    padding: 30px;
+    border-radius: 12px;
+    width: 250px;
+    border: 1px solid #1d3859;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    border-color: #00aaff;
+}
+
+.card h3 {
+    color: #00aaff;
+    margin-bottom: 15px;
+}
+
+footer {
+    background: #101a2c;
+    padding: 25px;
+    text-align: center;
+    color: #aaa;
+}
+
+@media (max-width: 600px) {
+    header {
+        justify-content: center;
+    }
+
+    nav {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">WorkDevolp</div>
+
+    <nav>
+        <a href="#home">الرئيسية</a>
+        <a href="#about">من نحن</a>
+        <a href="#services">خدماتنا</a>
+        <a href="#contact">تواصل معنا</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+
+    <h1>مرحباً بك في <span>WorkDevolp</span></h1>
+
+    <p>
+        نحن شركة برمجية نعمل على تحويل الأفكار إلى
+        مواقع إلكترونية وحلول رقمية مبتكرة.
+        ابدأ فكرتك معنا اليوم!
+    </p>
+
+    <a class="btn" href="#services">اكتشف خدماتنا</a>
+
+</div>
+
+<section id="about">
+
+    <h2>من نحن؟</h2>
+
+    <p>
+        WorkDevolp شركة برمجية تهتم بتطوير المواقع
+        الإلكترونية والتكنولوجيا والإبداع الرقمي،
+        ونسعى دائماً لتقديم حلول تقنية مميزة.
+    </p>
+
+</section>
+
+<section id="services">
+
+    <h2>خدماتنا</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>تصميم المواقع</h3>
+            <p>تصميم مواقع إلكترونية عصرية وجذابة.</p>
+        </div>
+
+        <div class="card">
+            <h3>البرمجة</h3>
+            <p>إنشاء وتطوير المشاريع البرمجية.</p>
+        </div>
+
+        <div class="card">
+            <h3>التصميم الرقمي</h3>
+            <p>تصميمات إبداعية للمشاريع والشركات.</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="contact">
+
+    <h2>تواصل معنا</h2>
+
+    <p>
+        هل لديك فكرة أو مشروع؟
+        يسعدنا استقبال رسالتك.
+    </p>
+
+    <a class="btn"
+       href="https://mail.google.com/mail/?view=cm&fs=1&to=ahmadhamdyelfard@gmail.com"
+       target="_blank"
+       rel="noopener noreferrer">
+       راسلنا الآن
+    </a>
+
+</section>
+
+<footer>
+
+    جميع الحقوق محفوظة © WorkDevolp 2026
+
+    <br><br>
+
+    تصميم وتطوير WorkDevolp
+
+</footer>
+
+</body>
+</html>
